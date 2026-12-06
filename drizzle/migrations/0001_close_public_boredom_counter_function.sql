@@ -1,0 +1,1 @@
+REVOKE ALL ON FUNCTION public.increment_clicks() FROM PUBLIC, anon, authenticated;

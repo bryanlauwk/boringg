@@ -1,5 +1,20 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796528632247,
+      "tag": "0000_lock_down_unused_boredom_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796528659437,
+      "tag": "0001_close_public_boredom_counter_function",
+      "breakpoints": true
+    }
+  ]
 }
